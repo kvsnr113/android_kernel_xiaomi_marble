@@ -48,7 +48,6 @@ sensors_ssc.ko
 glink_pkt.ko
 glink_probe.ko
 pmic_glink.ko
-qti_battery_debug.ko
 altmode-glink.ko
 pmic-pon-log.ko
 qpnp-pbs.ko
@@ -62,9 +61,6 @@ qcom_soc_wdt.ko
 sys_pm_vx.ko
 msm_ext_display.ko
 icnss2.ko
-plh_scmi.ko
-gplaf_scmi.ko
-shared_rail_scmi.ko
 qdss_bridge.ko
 memlat.ko
 qcom_logbuf_vendor_hooks.ko
@@ -85,8 +81,6 @@ qseecom-mod.ko
 qcom-i2c-pmic.ko
 sg.ko
 spi-msm-geni.ko
-spmi-pmic-arb-debug.ko
-spmi-glink-debug.ko
 cnss2.ko
 cnss_utils.ko
 wlan_firmware_service.ko
@@ -149,7 +143,6 @@ mi_thermal_interface.ko
 btpower.ko
 bt_fm_slim.ko
 qcom_edac.ko
-qcom-cpufreq-hw-debug.ko
 qcom_lpm.ko
 sdhci-msm.ko
 leds-qti-flash.ko
@@ -191,7 +184,6 @@ mtdoops.ko
 slimbus.ko
 slim-qcom-ngd-ctrl.ko
 hwmon.ko
-qti_amoled_ecm.ko
 snd-usb-audio-qmi.ko
 qrtr-smd.ko
 qrtr-mhi.ko
