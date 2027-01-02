@@ -56,7 +56,6 @@ pmic_glink.ko
 qti_battery_debug.ko
 altmode-glink.ko
 pmic-pon-log.ko
-msm_performance.ko
 qpnp-pbs.ko
 cdsprm.ko
 fsa4480-i2c.ko
